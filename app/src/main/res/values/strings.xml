@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Arc</string>
+    <string name="health_connect_rationale">Arc needs access to read your heart rate, sleep, resting HR, and activity from Samsung Health via Health Connect to calculate your WHOOP-style Strain, Recovery, and Sleep performance.</string>
+</resources>

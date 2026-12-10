@@ -1,0 +1,23 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE / Android Studio
+.idea/
+*.iml
+.DS_Store
+
+# Logs & local workspace metadata
+*.log
+craft.json
+feed.json
+usage.json
+inbox/
+investigation.cany/
+capture/
