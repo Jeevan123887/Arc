@@ -6,6 +6,14 @@
 
 ---
 
+## App UI Preview
+
+| Dashboard Overview | Heart & Stress · Watch Pairing |
+| :---: | :---: |
+| ![Arc Dashboard](docs/images/arc-dashboard.jpg) | ![Arc Heart & Stress and Onboarding](docs/images/arc-screens.jpg) |
+
+---
+
 ## 1. Why Existing GitHub Apps Fail with Samsung Health & How Arc Solves It
 
 Many open-source Wear OS / Whoop clones only work with Google Fit, Fitbit, or Polar because Samsung restricts direct, proprietary third-party SDK access to the Samsung Health backend.
